@@ -1,2 +1,1 @@
-Azure Function creates a Zip data package inside the folder created before
-
+Azure Function creates a Zip data package inside the folder in Azure Blob container
